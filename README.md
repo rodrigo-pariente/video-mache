@@ -1,4 +1,4 @@
-# Video Máchê
+# Video Mâché
 
 Bash script to almagamate random sections of defined lenght in given videos.
 
@@ -12,7 +12,8 @@ The expected output is random sections of given duration joined in a single vide
 
 ## Dependencies
 
-This script depends on:
+This script depends on the programs:
+- date
 - mktemp
 - ffmpeg
 - ffprobe
