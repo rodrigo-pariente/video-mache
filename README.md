@@ -1,6 +1,8 @@
 # Video Mâché
 
-Bash script to almagamate random sections of defined lenght in given videos.
+Bash script to amalgamate random sections of defined lenght in given videos.
+
+Particularly useful for creating condensed versions of long videos, such as travel footage, timelapses, or screen recordings.
 
 
 ## How to Use
